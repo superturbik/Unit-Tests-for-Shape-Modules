@@ -9,7 +9,7 @@ The tests check the correctness of the area and perimeter calculation functions 
 
 ## Test plan
 
-###1. Testing goals and Objectives
+### 1. Testing goals and Objectives
 - **Goal:** Checking the correctness of calculations of area and perimeter for circles, squares and triangles.  
 - **Tasks:**
 - Checking the 'area` and `perimeter` functions for correct results at standard and extreme values.
@@ -24,12 +24,12 @@ The tests check the correctness of the area and perimeter calculation functions 
   - `triangle.area(a, h)` and `triangle.perimeter(a, b, c)`
 - All functions return numeric values.
 
-###3. Testing Area
+### 3. Testing Area
 - Main module: area and perimeter calculation functions.
 - Input data: zeros and positive numbers.
 - Output data: expected calculation results.
 
-###4. Testing Strategy
+### 4. Testing Strategy
 - **Method:** Unit testing using Python `unittest'.
 - **Types of testing:** Functional tests to verify mathematical calculations.
 - **Approach:** Each test class checks one shape (Circle, Square, Triangle). In each class, several scenarios are tested: zero value, positive numbers.
